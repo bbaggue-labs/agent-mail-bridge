@@ -15,6 +15,22 @@ AI agent replies are often plain text, may contain stale data or quoted previous
 - Transactional SQLite state, pending review, approval and rejection.
 - No dependencies beyond Python's standard library.
 
+## Real-world motivation: FitnessMate
+
+This project grew out of a private, actively developed Android and Wear OS fitness application called **FitnessMate**. Its existing workflow uses versioned messages to request AI coaching feedback, review proposed strategy changes, and apply only explicitly approved changes to a subsequent session.
+
+The standalone Python bridge in this repository is a new reference implementation of that pattern, **not a library currently integrated into FitnessMate**. The private app's source and user records are not published.
+
+- [FitnessMate architecture case study](docs/fitnessmate-case-study.md) — existing application workflow, validation boundaries, and development status.
+- [Runnable synthetic fitness example](examples/fitnessmate_demo.py) — demonstrates a proposed setting change, pending review, explicit approval or rejection, and replay protection.
+
+```sh
+python -m pip install .
+python examples/fitnessmate_demo.py
+```
+
+The demo is a local simulation, not a medical recommendation, live email integration or agent API call.
+
 ## Quick start
 
 Python 3.10 or later is required. From the source checkout:
