@@ -31,6 +31,19 @@ python examples/fitnessmate_demo.py
 
 The demo is a local simulation, not a medical recommendation, live email integration or agent API call.
 
+### Screenshots from the existing app
+
+<table>
+<tr><th>Review an agent suggestion (Android)</th><th>Approved plan (Android)</th><th>Versioned plan (Wear OS)</th></tr>
+<tr>
+<td><img src="docs/images/fitnessmate-proposal-review.png" width="310" alt="FitnessMate QA: agent suggestion with accept and reject controls"></td>
+<td><img src="docs/images/fitnessmate-approved-phone.png" width="190" alt="FitnessMate QA: approved versioned plan on the phone"></td>
+<td><img src="docs/images/fitnessmate-approved-watch.png" width="170" alt="FitnessMate QA: versioned plan on the watch"></td>
+</tr>
+</table>
+
+*Actual screenshots of the private FitnessMate app running in isolated Android/Wear OS QA emulators (not generated mockups). These separate test scenarios illustrate the design; they do not establish live email delivery, device-to-device synchronization, or integration of this Python bridge. Korean UI captions are explained in the [case study screenshot gallery](docs/fitnessmate-case-study.md#screenshots).*
+
 ## Quick start
 
 Python 3.10 or later is required. From the source checkout:

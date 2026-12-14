@@ -43,6 +43,28 @@ The preceding December 12 report records Gmail read/send authorization and permi
 
 These build reports are internal and are not independently reproducible from this public repository. No external users, downloads, production deployment, or health outcomes are claimed for Agent Mail Bridge.
 
+## Screenshots
+
+These are screenshots captured from the actual FitnessMate application, not generated UI concepts. The first four are separate QA emulator scenarios from builds 34–35; the final watch screenshot is a build 33 real-device capture. The Android proposal test used synthetic messages and a mock mail boundary, and the approved-plan phone test used isolated synthetic data. These screenshots do **not** document a single live end-to-end transaction, external adoption, or integration with the public Python bridge.
+
+| Request and review inbox (Android) | Review a one-visit suggestion (Android) |
+| --- | --- |
+| <img src="images/fitnessmate-request-review.png" width="240" alt="Empty plan review inbox and request button"> | <img src="images/fitnessmate-proposal-review.png" width="390" alt="Mock suggestion with expiry and accept or reject controls"> |
+| Request a plan, check for replies, or import an agreed plan. No active approved strategy is shown. | Read the suggestion and reason, then choose to accept it for the next visit or reject it. |
+
+| Approved plan (Android) | Versioned plan (Wear OS emulator) |
+| --- | --- |
+| <img src="images/fitnessmate-approved-phone.png" width="240" alt="Approved plan version 1 on Android, watch receipt unconfirmed"> | <img src="images/fitnessmate-approved-watch.png" width="210" alt="Version 1 plan in Wear OS QA"> |
+| The app displays a versioned plan, validity window, edit/prepare controls, and explicitly notes that watch receipt is unconfirmed. | A separate Wear OS QA scenario displays the approved plan entry and version. |
+
+### Physical watch UI
+
+<img src="images/fitnessmate-physical-watch.png" width="220" alt="FitnessMate build 33 on a physical Galaxy Watch displaying its workout selection screen">
+
+Build 33 real-device QA screenshot: FitnessMate's workout selection interface indicates a connected Fold7. This is evidence of an app running on a physical watch, not evidence of the bridge's deployment or of a live AI request/reply.
+
+**Publication scope:** UI captures only, cropped where appropriate and re-encoded to omit original image metadata. No private source code, credentials, mailbox contents, database files, or personal health records are provided.
+
 ## Reproduce the public demonstration
 
 From a checkout of this repository:
